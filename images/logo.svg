@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="220" height="44" viewBox="0 0 220 44" role="img" aria-label="Smoke Free Checker">
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="44" viewBox="0 0 280 44" role="img" aria-label="Smoke Free Checker">
   <rect x="2" y="2" width="40" height="40" rx="10" fill="#0f766e"/>
   <path d="M12 23 L19 30 L32 15" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="52" y="29" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#1c1c1c">Smoke <tspan fill="#0f766e">Free</tspan> Checker</text>
+  <text x="52" y="29" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#1c1c1c" textLength="220" lengthAdjust="spacingAndGlyphs">Smoke <tspan fill="#0f766e">Free</tspan> Checker</text>
 </svg>
