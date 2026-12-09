@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://smoke-free-checker.pages.dev/">
 <meta name="robots" content="index, follow">
 <link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 <script src="checker.js" defer></script>
 <script type="application/ld+json">
 {
@@ -28,7 +29,7 @@
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="site-title" href="index.html">Smoke <span>Free</span> Checker</a>
+    <a class="site-title" href="index.html"><img src="images/logo.svg" alt="Smoke Free Checker" class="site-logo" width="220" height="44"></a>
     <nav class="main-nav" aria-label="Main navigation">
       <a href="index.html" aria-current="page">Home</a>
       <a href="retailer.html">Retailer checker</a>
@@ -43,12 +44,9 @@
   <section class="hero">
     <h1>UK Smoking Ban Age Checker</h1>
     <p class="lede">Find out in seconds whether you can buy tobacco under the UK smoking ban 2027. Enter your date of birth below for an instant answer — free, and nothing you type leaves your browser.</p>
-    <figure>
-      <img src="images/hero-checker.webp" alt="Illustration of a person checking a date of birth on a smartphone, with a calendar showing a circled date and an ID card" width="800" height="450" loading="eager">
-    </figure>
   </section>
 
-  <section class="checker" aria-labelledby="checker-heading">
+  <section class="checker checker-hero" aria-labelledby="checker-heading">
     <h2 id="checker-heading">Smoke free generation checker</h2>
     <p>Use this checker to see how the Tobacco and Vapes Act 2026 applies to you. One question, one answer.</p>
     <form data-mode="consumer" novalidate>
@@ -64,6 +62,10 @@
       <p><small>Your date of birth is checked on your own device. It is never sent to us or stored anywhere.</small></p>
     </form>
   </section>
+
+  <figure class="hero-figure">
+    <img src="images/hero-checker.webp" alt="Illustration of a person checking a date of birth on a smartphone, with a calendar showing a circled date and an ID card" width="800" height="450" loading="eager">
+  </figure>
 
   <section aria-labelledby="how-heading">
     <h2 id="how-heading">How the new rule works</h2>
