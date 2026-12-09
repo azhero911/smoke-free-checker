@@ -47,8 +47,9 @@ small { color: var(--muted); }
 /* ---------- Header & nav ---------- */
 .site-header { border-bottom: 1px solid var(--border); background: #fff; }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1rem; padding-top: 0.7rem; padding-bottom: 0.7rem; }
-.site-title { font-size: 1.15rem; font-weight: 700; color: var(--text); text-decoration: none; margin-right: auto; }
+.site-title { font-size: 1.15rem; font-weight: 700; color: var(--text); text-decoration: none; margin-right: auto; display: flex; align-items: center; }
 .site-title span { color: var(--accent); }
+.site-logo { height: 44px; width: auto; display: block; }
 .main-nav { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; }
 .main-nav a { color: var(--text); text-decoration: none; font-size: 0.95rem; padding: 0.2rem 0; }
 .main-nav a:hover { color: var(--accent); text-decoration: underline; }
@@ -62,6 +63,19 @@ small { color: var(--muted); }
 
 /* ---------- Checker card ---------- */
 .checker { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 1.2rem 1rem; margin: 1.2rem 0; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); }
+
+/* ---------- Checker hero: bold coloured card, first thing under the title ---------- */
+.checker-hero { background: var(--accent); border: none; color: #fff; padding: 1.6rem 1.2rem; box-shadow: 0 4px 18px rgba(15, 118, 110, 0.35); }
+.checker-hero h2 { color: #fff; font-size: 1.5rem; }
+.checker-hero label { color: #fff; font-size: 1.1rem; }
+.checker-hero input[type="date"] { font-size: 1.2rem; font-weight: 700; padding: 0.85rem 0.9rem; border: 2px solid #fff; }
+.checker-hero .btn { background: #fff; color: var(--accent-dark); font-size: 1.1rem; padding: 0.85rem 1.6rem; }
+.checker-hero .btn:hover { background: var(--accent-tint); color: var(--accent-dark); }
+.checker-hero .vape-note { background: rgba(255, 255, 255, 0.14); border-left-color: #fff; color: #fff; }
+.checker-hero .vape-note a { color: #fff; text-decoration: underline; }
+.checker-hero small { color: rgba(255, 255, 255, 0.85); }
+.hero-figure { margin: 1.2rem 0; }
+.hero-figure img { border-radius: 12px; }
 .checker h2 { margin-top: 0; }
 .checker label { display: block; font-weight: 700; margin-bottom: 0.4rem; }
 .checker input[type="date"] {
@@ -161,7 +175,14 @@ small { color: var(--muted); }
   h1 { font-size: 2.1rem; }
   .rules { grid-template-columns: 1fr 1fr; }
   .checker { padding: 1.5rem; }
+  .checker-hero { padding: 2rem; }
+  .checker-hero h2 { font-size: 1.7rem; }
   .hero { padding-top: 2.2rem; }
+}
+
+/* ---------- Desktop width: 1350px, mobile stays as it is ---------- */
+@media (min-width: 1024px) {
+  .wrap { max-width: 1350px; padding: 0 32px; }
 }
 
 /* ---------- Print: only the statutory notice ---------- */
